@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOONSHOP ✨</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #ffe6f0;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* HEADER */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #ffb6c1;
+      padding: 15px 20px;
+      color: white;
+      font-weight: bold;
+      font-size: 20px;
+      box-shadow: 0 2px 8px rgba(255, 105, 180, 0.3);
+    }
+
+    .header-right {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .header-right img {
+      width: 36px;
+      height: 36px;
+      background-color: #fff;
+      border-radius: 50%;
+      padding: 5px;
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .header-right img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 2px 6px rgba(255, 105, 180, 0.4);
+    }
+
+    /* SEARCH BAR */
+    .search-bar {
+      display: flex;
+      align-items: center;
+      background-color: #fff;
+      margin: 15px 20px;
+      padding: 10px 15px;
+      border-radius: 30px;
+      box-shadow: 0 3px 8px rgba(255, 182, 193, 0.3);
+    }
+
+    .search-bar input {
+      border: none;
+      outline: none;
+      flex: 1;
+      font-size: 14px;
+    }
+
+    .search-icons {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .search-icons img {
+      width: 22px;
+      height: 22px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .search-icons img:hover {
+      transform: scale(1.1);
+    }
+
+    /* ===== WRAPPER UTAMA ===== */
+.banner-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+}
+
+/* ====== BANNER CENTER ====== */
+    .banner-container {
+     position: relative;
+     width: 90%;               /* biar tidak full, tampak di tengah */
+     max-width: 800px;         /* batas lebar maksimum */
+     margin: 30px auto;        /* auto = center horizontal */
+     border-radius: 20px;
+     overflow: hidden;
+     box-shadow: 0 4px 10px rgba(255, 105, 180, 0.3);
+    }
+    /* Gambar banner */
+    .banner-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    }
+    /* Konten teks di tengah gambar */
+.banner-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  background: rgba(255, 105, 180, 0.3);
+  padding: 20px 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.banner-content h2 {
+  font-size: 26px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.banner-content p {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.shop-now {
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.shop-now:hover {
+  background-color: #ff4081;
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+  .banner-container {
+    width: 95%;
+  }
+  .banner-content h2 {
+    font-size: 20px;
+    }
+  .banner-content p {
+    font-size: 14px;
+  }
+}
+
+    /* PRODUK */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      padding: 10px 20px;
+    }
+
+    .product {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(255, 182, 193, 0.3);
+      text-align: center;
+      padding: 15px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(255, 182, 193, 0.5);
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .product h3 {
+      font-size: 14px;
+      color: #444;
+      margin: 10px 0;
+    }
+
+    .price {
+      color: #ff69b4;
+      font-weight: bold;
+    }
+
+    .btn-cart {
+      background-color: #ff69b4;
+      border: none;
+      color: white;
+      padding: 8px 10px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .btn-cart:hover {
+      background-color: #ff4081;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 600px) {
+      .products {
+        grid-template-columns: 1fr;
+      }
+
+      .header-right img {
+        width: 30px;
+        height: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">MOONSHOP ✨</div>
+    <div class="header-right">
+      <!-- Ganti URL sesuai file kamu -->
+      <img src="https://cdn-icons-png.flaticon.com/512/482/482541.png" alt="Dompet">
+      <img src="https://cdn-icons-png.flaticon.com/512/3144/3144456.png" alt="Keranjang">
+      <img src="https://cdn-icons-png.flaticon.com/512/2462/2462719.png" alt="Pesan">
+    </div>
+  </header>
+
+  <!-- SEARCH BAR -->
+  <div class="search-bar">
+    <input type="text" placeholder="Cari produk...">
+    <div class="search-icons">
+      <img src="https://cdn-icons-png.flaticon.com/512/685/685655.png" alt="Kamera">
+      <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" alt="Hati">
+    </div>
+  </div>
+
+  <!-- BANNER PROMO -->
+  <header class="banner-container">
+  <img src="https://www.shutterstock.com/image-vector/mega-sale-special-offer-30-260nw-2165300887.jpg" alt="Gambar Banner">
+  <div class="banner-content">
+    <h2>MEGA SALE</h2>
+    <p>Special Offer up to 90% OFF 🎉</p>
+    <button class="shop-now">Shop Now</button>
+  </div></br>
+
+  <img src="https://i.pinimg.com/736x/87/8d/6c/878d6c1f4df971256f7db34b365f2826.jpg" alt="Gambar Banner">
+  <div class="banner-content">
+    <h2>MEGA SALE</h2>
+    <p>Special Offer up to 90% OFF 🎉</p>
+    <button class="shop-now">Shop Now</button>
+  </div>
+</header>
+
+  <!-- PRODUK -->
+  <section class="products">
+    <div class="product">
+      <img src="https://down-id.img.susercontent.com/file/id-11134207-7r98u-lw2p1b64ko8c4a" alt="Tas Wanita">
+      <h3>Paris Classic Tas Wanita Fashion Pink</h3>
+      <p class="price">Rp229.500</p>
+      <button class="btn-cart">🛒</button>
+    </div>
+
+    <div class="product">
+      <img src="https://down-id.img.susercontent.com/file/id-11134207-7ras8-m63e0vjpjydv15" alt="Tas Wanita">
+      <h3>ACE FREE Jasmine Bag Sling Pink</h3>
+      <p class="price">Rp69.750</p>
+      <button class="btn-cart">🛒</button>
+    </div>
+
+    <div class="product">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1o3yX7eAyi066WlpPl_YRGcN-8_I5d2VrHMRWGaXS1s6IRXqlYAR0aLusd4QY9pdJTzA&usqp=CAU" alt="Sepatu Heels">
+      <h3>Oyku Official Store -Aurora Heels Zara 5 cm</h3>
+      <p class="price">Rp108.768</p>
+      <button class="btn-cart">🛒</button>
+    </div>
+
+    <div class="product">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdjzS8qjcyzFRKzrQEGUFv_C9NARIAvXSPLMZ2dL8xoyQt9PnPjM5p4-Ji-naLFEz6KSM&usqp=CAU" alt="Sepatu">
+      <h3>FINDAL Sepatu Wanita Heels 7cm Platform Korean</h3>
+      <p class="price">Rp136.553</p>
+      <button class="btn-cart">🛒</button>
+    </div>
+  </section>
+
+  <script>
+    document.querySelectorAll('.btn-cart').forEach(button => {
+      button.addEventListener('click', () => {
+        alert('Produk ditambahkan ke keranjang 🛍️');
+      });
+    });
+  </script>
+</body>
+</html>
